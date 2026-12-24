@@ -1,9 +1,9 @@
 requests==2.34.2
 beautifulsoup4==4.15.0
-boto3==1.44.23
+boto3==1.45.5
 python-dotenv==1.2.4
 Pillow==13.0.0
 gtts==2.5.4
 edge-tts==7.4.2
-playwright==1.66.0
+playwright==1.66.1
 python-telegram-bot[job-queue]==20.8
