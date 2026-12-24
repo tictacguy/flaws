@@ -11,18 +11,18 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@remotion/animation-utils": "4.0.550",
-    "@remotion/captions": "4.0.550",
-    "@remotion/cli": "4.0.550",
-    "@remotion/google-fonts": "4.0.550",
-    "@remotion/layout-utils": "4.0.550",
-    "@remotion/media-utils": "4.0.550",
-    "@remotion/shapes": "4.0.550",
-    "@remotion/transitions": "4.0.550",
+    "@remotion/animation-utils": "4.0.551",
+    "@remotion/captions": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/google-fonts": "4.0.551",
+    "@remotion/layout-utils": "4.0.551",
+    "@remotion/media-utils": "4.0.551",
+    "@remotion/shapes": "4.0.551",
+    "@remotion/transitions": "4.0.551",
     "lucide-react": "^1.17.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
-    "remotion": "4.0.550"
+    "remotion": "4.0.551"
   },
   "devDependencies": {
     "@types/react": "^19.2.15",
